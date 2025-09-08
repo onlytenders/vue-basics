@@ -6,6 +6,7 @@ import Reactive from "./Reactive.vue"
 import Vfor from "./Vfor.vue"
 import Vif from "./Vif.vue";
 import Vmodel from "./Vmodel.vue";
+import Todo from "./Todo.vue";
 
 </script>
 
@@ -21,6 +22,8 @@ import Vmodel from "./Vmodel.vue";
   <Vif />
   <hr>
   <Vmodel />
+  <hr>
+  <Todo />
 </template>
 
 <style scoped>
